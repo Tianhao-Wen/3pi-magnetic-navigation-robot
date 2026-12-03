@@ -172,7 +172,7 @@ void returnToStartHeading(){
 
 //travel
 #define TRAVEL_TOLERANCE 21.0
-#define MOVE_PWM 18.0
+#define MOVE_PWM 25.0
 #define MOVE_GAIN 40.0
 #define MOVE_MAX_STEER 35.0
 #define RETURN_TO_TURN_ANGLE 0.5
